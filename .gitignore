@@ -1,0 +1,16 @@
+# secrets
+.gemini_key
+.env
+
+# pipeline outputs
+crime_articles/
+extracted_articles/
+rendered_pages/
+test_crime_in/
+test_crime_out/
+
+# python
+__pycache__/
+*.pyc
+venv*/
+.venv/
